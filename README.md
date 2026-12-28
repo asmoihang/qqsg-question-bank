@@ -4,7 +4,7 @@
 
 <p align="center">
   <a name="qq-三国题库"></a>
-  <strong>6,080 道题</strong> · 6,293 条参考答案 · 更新至 2026&nbsp;年&nbsp;12&nbsp;月&nbsp;25&nbsp;日 · <a href="#使用许可">CC BY 4.0</a>
+  <strong>6,080 道题</strong> · 6,293 条参考答案 · 更新至 2026&nbsp;年&nbsp;12&nbsp;月&nbsp;25&nbsp;日 · <a href="#使用许可">CC0 1.0</a>
 </p>
 
 用 `Ctrl + F`（Mac 用 `⌘ + F`）搜索题干关键词。139 道题列出了多个答案，请对照游戏选项。答案沿用原题库，可能有错漏。
@@ -6344,6 +6344,8 @@
 
 ## 使用许可
 
-[《QQ 三国题库》](https://github.com/asmoihang/qqsg-question-bank)由北港工坊、SG看板整理。作者有权授权的题库整理成果采用 [知识共享署名 4.0 国际许可协议（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。游戏原题等第三方内容的权利归各自权利人所有。
+[《QQ 三国题库》](https://github.com/asmoihang/qqsg-question-bank)由北港工坊、SG看板整理。
 
-转载或改编时，请署名“北港工坊、SG看板”，附上题库和许可链接，并标明所做的修改。
+题库整理成果采用 [CC0 1.0 通用](https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hans) 声明。你可以自由复制、修改、分享或商用这些成果，无需署名。
+
+本声明仅适用于整理者享有权利的部分。游戏原题等第三方内容的权利归各自权利人所有。
