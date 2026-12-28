@@ -1,10 +1,11 @@
-<img align="right" src="./beigang.svg" width="96" height="96" alt="北港 · 逆风">
+<p align="center">
+  <img src="./beigang.svg" width="100%" alt="QQ 三国题库 · 作者 北港工坊、SG看板">
+</p>
 
-# QQ 三国题库
-
-**作者**　北港工坊、SG看板
-
-**6,080 道题** · 6,293 条参考答案 · 更新至 2026 年 12 月 25 日 · [CC BY 4.0](#使用许可)
+<p align="center">
+  <a name="qq-三国题库"></a>
+  <strong>6,080 道题</strong> · 6,293 条参考答案 · 更新至 2026&nbsp;年&nbsp;12&nbsp;月&nbsp;25&nbsp;日 · <a href="#使用许可">CC BY 4.0</a>
+</p>
 
 用 `Ctrl + F`（Mac 用 `⌘ + F`）搜索题干关键词。139 道题列出了多个答案，请对照游戏选项。答案沿用原题库，可能有错漏。
 
