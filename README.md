@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./beigang.svg" width="100%" alt="QQ 三国题库 · 作者 北港工坊、SG看板">
+  <img src="./beigang.gif" width="100%" alt="QQ 三国题库 · 作者 北港工坊、SG看板">
 </p>
 
 <p align="center">
