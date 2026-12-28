@@ -1,4 +1,8 @@
+<img align="right" src="./beigang.svg" width="96" height="96" alt="北港 · 逆风">
+
 # QQ 三国题库
+
+**作者**　北港工坊、SG看板
 
 **6,080 道题** · 6,293 条参考答案 · 更新至 2026 年 12 月 25 日 · [CC BY 4.0](#使用许可)
 
@@ -6339,6 +6343,6 @@
 
 ## 使用许可
 
-本题库由 [asmoihang](https://github.com/asmoihang/qqsg-question-bank) 整理。整理者有权授权的部分采用 [知识共享署名 4.0 国际许可协议（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。游戏原题等第三方内容的权利归各自权利人所有。
+[《QQ 三国题库》](https://github.com/asmoihang/qqsg-question-bank)由北港工坊、SG看板整理。作者有权授权的题库整理成果采用 [知识共享署名 4.0 国际许可协议（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。游戏原题等第三方内容的权利归各自权利人所有。
 
-转载或改编时，请注明整理者 asmoihang，附上题库和许可链接，并标明所做的修改。
+转载或改编时，请署名“北港工坊、SG看板”，附上题库和许可链接，并标明所做的修改。
